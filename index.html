@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+<h1 id="title">NPG Survey Form</h1>
+<p id="description">We are conducting a survey where everyone voice out.</p>
+<form id="survey-form">
+
+  <label id="name-label" for="name">Full  Name</label>
+<input id="name"
+       type="text"
+       placeholder="pheh nichol"
+       required>
+       
+  <br></br>
+<label id="email-label" for="email">Email</label>
+<input id="email"
+        type="email"
+        placeholder="nic@gmail.com"
+        required>
+
+  <br></br>
+<label id="number-label" for="number">Age(years)</label>
+<input id="number"
+        name="age"
+       type="number",
+       placeholder=" e.g.00"
+       min="20"
+       max="70"
+       step="1">
+
+<br></br>
+<label for="dropdown">How did you hear about us?</label>
+<select id="dropdown" name="referral">
+  <option value="" disable selected>-- Please select an option --</option>
+  <option value="social">Social Media</option>
+  <option value="friend">Friend</option>
+</select> 
+
+<br></br>
+<fieldset>
+  <legend>Preferred contact method</legend>
+  <label>
+    <input type="radio" name="contact-preference" value="email">Email
+  </label>
+  <label>
+    <input type="radio" name="contact-preference" value="phone">Phone
+  </label>
+  <label>
+    <input type="radio" name="contact-preference" value="text">SMS/Text
+  </label>
+</fieldset>
+
+<br>
+<fieldset>
+  <legend>Which feature interest you(select all that apply)</legend>
+  <label>
+    <input type="checkbox" name="features" value="analytics">Advance Analytics
+  </label>
+  <label>
+    <input type="checkbox" name="features" value="support">24/7 Customer Support
+  </label>
+  <label>
+    <input type="checkbox" name="features" value="mobile">Mobile App integration
+  </label>
+</fieldset>
+
+<br>
+<label for="comments">Additional comments or suggestions</label><br>
+<textarea id="comments" name="comments" row="4" cols="47" placeholder="share any feed!, ideas,  or thoughts"></textarea>
+<br>
+<button id="submit" type="submit">Submit Survey</button>
+</form>
+</body>
+</html>
